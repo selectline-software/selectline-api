@@ -1,10 +1,10 @@
 {
   "info": {
-    "_postman_id": "456dedc3-1d96-4baf-af5a-d35f53e16984",
+    "_postman_id": "382fdf26-e3fe-400b-a3c8-626df6a19fde",
     "name": "API",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "18638996",
-    "_collection_link": "https://go.postman.co/collection/8144432-456dedc3-1d96-4baf-af5a-d35f53e16984?source=collection_link"
+    "_collection_link": "https://go.postman.co/collection/60334339-382fdf26-e3fe-400b-a3c8-626df6a19fde?source=collection_link"
   },
   "item": [
     {
@@ -32,7 +32,6 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
                     "value": "application/json",
                     "type": "text"
                   }
@@ -87,9 +86,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "url": {
@@ -1575,9 +1573,8 @@
                         "header": [
                           {
                             "key": "Content-Type",
-                            "name": "Content-Type",
-                            "type": "text",
-                            "value": "application/json"
+                            "value": "application/json",
+                            "type": "text"
                           }
                         ],
                         "body": {
@@ -1672,9 +1669,8 @@
                         "header": [
                           {
                             "key": "Content-Type",
-                            "name": "Content-Type",
-                            "type": "text",
-                            "value": "application/json"
+                            "value": "application/json",
+                            "type": "text"
                           }
                         ],
                         "body": {
@@ -1905,9 +1901,8 @@
                     "header": [
                       {
                         "key": "Content-Type",
-                        "name": "Content-Type",
-                        "type": "text",
-                        "value": "application/json"
+                        "value": "application/json",
+                        "type": "text"
                       }
                     ],
                     "body": {
@@ -1952,9 +1947,8 @@
                     "header": [
                       {
                         "key": "Content-Type",
-                        "name": "Content-Type",
-                        "type": "text",
-                        "value": "application/json"
+                        "value": "application/json",
+                        "type": "text"
                       }
                     ],
                     "body": {
@@ -1998,8 +1992,8 @@
                     "header": [
                       {
                         "key": "Content-Type",
-                        "type": "text",
-                        "value": "application/json"
+                        "value": "application/json",
+                        "type": "text"
                       }
                     ],
                     "body": {
@@ -2091,9 +2085,8 @@
                     "header": [
                       {
                         "key": "Content-Type",
-                        "name": "Content-Type",
-                        "type": "text",
-                        "value": "application/json"
+                        "value": "application/json",
+                        "type": "text"
                       }
                     ],
                     "body": {
@@ -2292,9 +2285,8 @@
                     "header": [
                       {
                         "key": "Content-Type",
-                        "name": "Content-Type",
-                        "type": "text",
-                        "value": "application/json"
+                        "value": "application/json",
+                        "type": "text"
                       }
                     ],
                     "body": {
@@ -2339,9 +2331,8 @@
                     "header": [
                       {
                         "key": "Content-Type",
-                        "name": "Content-Type",
-                        "type": "text",
-                        "value": "application/json"
+                        "value": "application/json",
+                        "type": "text"
                       }
                     ],
                     "body": {
@@ -2481,9 +2472,8 @@
                     "header": [
                       {
                         "key": "Content-Type",
-                        "name": "Content-Type",
-                        "type": "text",
-                        "value": "application/json"
+                        "value": "application/json",
+                        "type": "text"
                       }
                     ],
                     "body": {
@@ -2530,9 +2520,8 @@
                     "header": [
                       {
                         "key": "Content-Type",
-                        "name": "Content-Type",
-                        "type": "text",
-                        "value": "application/json"
+                        "value": "application/json",
+                        "type": "text"
                       }
                     ],
                     "body": {
@@ -2577,9 +2566,8 @@
                     "header": [
                       {
                         "key": "Content-Type",
-                        "name": "Content-Type",
-                        "type": "text",
-                        "value": "application/json"
+                        "value": "application/json",
+                        "type": "text"
                       }
                     ],
                     "body": {
@@ -2695,9 +2683,8 @@
                     "header": [
                       {
                         "key": "Content-Type",
-                        "name": "Content-Type",
-                        "type": "text",
-                        "value": "application/json"
+                        "value": "application/json",
+                        "type": "text"
                       }
                     ],
                     "url": {
@@ -2961,9 +2948,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "url": {
@@ -3086,7 +3072,6 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
                     "value": "application/json",
                     "type": "text"
                   }
@@ -3131,7 +3116,6 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
                     "value": "application/json",
                     "type": "text"
                   }
@@ -3182,9 +3166,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "body": {
@@ -3319,7 +3302,6 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
                     "value": "application/json",
                     "type": "text"
                   }
@@ -3450,9 +3432,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "body": {
@@ -3495,9 +3476,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "body": {
@@ -3704,9 +3684,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "url": {
@@ -4325,9 +4304,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -4370,9 +4348,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -4684,7 +4661,6 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
                     "value": "application/json",
                     "type": "text"
                   }
@@ -4736,9 +4712,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "url": {
@@ -4777,9 +4752,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "url": {
@@ -4824,9 +4798,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -4874,9 +4847,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -4925,9 +4897,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "url": {
@@ -5244,7 +5215,6 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
                     "value": "application/json",
                     "type": "text"
                   }
@@ -5288,9 +5258,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "body": {
@@ -5403,7 +5372,6 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
                     "value": "application/json",
                     "type": "text"
                   }
@@ -5449,9 +5417,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "body": {
@@ -5653,7 +5620,6 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
                     "value": "application/json",
                     "type": "text"
                   }
@@ -5695,9 +5661,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "url": {
@@ -5738,9 +5703,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "url": {
@@ -5780,9 +5744,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "url": {
@@ -5823,9 +5786,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "url": {
@@ -5865,9 +5827,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "url": {
@@ -5908,9 +5869,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "url": {
@@ -5950,9 +5910,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "url": {
@@ -6056,7 +6015,10 @@
                   "name": "New Request",
                   "request": {
                     "method": "GET",
-                    "header": []
+                    "header": [],
+                    "url": {
+                      "raw": ""
+                    }
                   },
                   "response": []
                 }
@@ -6151,7 +6113,6 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
                     "value": "application/json",
                     "type": "text"
                   }
@@ -6195,9 +6156,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "body": {
@@ -6311,7 +6271,6 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
                     "value": "application/json",
                     "type": "text"
                   }
@@ -6357,9 +6316,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "body": {
@@ -6749,7 +6707,6 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
                     "value": "application/json",
                     "type": "text"
                   }
@@ -6793,9 +6750,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "body": {
@@ -7027,7 +6983,6 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
                     "value": "application/json",
                     "type": "text"
                   }
@@ -7073,7 +7028,6 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
                     "value": "application/json",
                     "type": "text"
                   }
@@ -7506,7 +7460,6 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
                 "value": "application/json",
                 "type": "text"
               }
@@ -7555,9 +7508,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -7612,7 +7564,6 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
                 "value": "application/json",
                 "type": "text"
               }
@@ -7659,7 +7610,6 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
                 "value": "application/json",
                 "type": "text"
               }
@@ -8388,9 +8338,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "body": {
@@ -8436,9 +8385,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "body": {
@@ -8484,9 +8432,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "body": {
@@ -8574,9 +8521,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "body": {
@@ -8622,9 +8568,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "body": {
@@ -8670,9 +8615,8 @@
                 "header": [
                   {
                     "key": "Content-Type",
-                    "name": "Content-Type",
-                    "type": "text",
-                    "value": "application/json"
+                    "value": "application/json",
+                    "type": "text"
                   }
                 ],
                 "body": {
@@ -9099,9 +9043,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "url": {
@@ -9145,9 +9088,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "url": {
@@ -9223,9 +9165,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -9267,9 +9208,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -9310,9 +9250,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -9355,9 +9294,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "url": {
@@ -9397,9 +9335,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -9443,9 +9380,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -9489,7 +9425,6 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
                 "value": "application/json",
                 "type": "text"
               }
@@ -9535,8 +9470,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -9580,8 +9515,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -9625,8 +9560,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -9670,9 +9605,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -9718,7 +9652,6 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
                 "value": "application/json",
                 "type": "text"
               }
@@ -9765,9 +9698,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -9813,9 +9745,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -9862,8 +9793,8 @@
             "header": [
               {
                 "key": "content-type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -9973,8 +9904,8 @@
                 },
                 {
                   "key": "listFilter.Filter",
-                  "type": "text",
                   "value": "Description CT 'Hack'",
+                  "type": "text",
                   "disabled": true
                 }
               ]
@@ -10029,8 +9960,8 @@
                 },
                 {
                   "key": "listFilter.Filter",
-                  "type": "text",
                   "value": "Description CT 'Hack'",
+                  "type": "text",
                   "disabled": true
                 },
                 {
@@ -10821,9 +10752,8 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
-                "type": "text",
-                "value": "application/json"
+                "value": "application/json",
+                "type": "text"
               }
             ],
             "body": {
@@ -11139,7 +11069,6 @@
             "header": [
               {
                 "key": "Content-Type",
-                "name": "Content-Type",
                 "value": "application/json",
                 "type": "text"
               }
@@ -11253,7 +11182,7 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{url}}/Accounting/Accounts?top=10&select=Account,AccountNumber,Name",
+              "raw": "{{url}}/Accounting/Accounts?top=10&filter=Type eq 'FinanceAccount'&select=Account,AccountNumber,Name",
               "host": [
                 "{{url}}"
               ],
@@ -11286,8 +11215,7 @@
                 },
                 {
                   "key": "filter",
-                  "value": "Type eq 'FinanceAccount'",
-                  "disabled": true
+                  "value": "Type eq 'FinanceAccount'"
                 },
                 {
                   "key": "select",
@@ -11295,6 +11223,47 @@
                 }
               ]
             }
+          },
+          "response": []
+        },
+        {
+          "name": "Read account",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/Accounts/:account",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "Accounts",
+                ":account"
+              ],
+              "variable": [
+                {
+                  "key": "account",
+                  "value": "1200"
+                }
+              ]
+            },
+            "description": "Holt Kontoinformationen eines Kontos."
           },
           "response": []
         },
@@ -11390,6 +11359,61 @@
                 }
               ]
             }
+          },
+          "response": []
+        },
+        {
+          "name": "Read balances of account",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/Balances/:account",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "Balances",
+                ":account"
+              ],
+              "query": [
+                {
+                  "key": "isBalanceOfTrade",
+                  "value": "true",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "count",
+                  "value": "true",
+                  "type": "text",
+                  "disabled": true
+                }
+              ],
+              "variable": [
+                {
+                  "key": "account",
+                  "value": "1200"
+                }
+              ]
+            },
+            "description": "Holt die Salden eines spezifischen Kontos.\n\n`isBalanceOfTrade` gibt an, ob die Salden der Steuerbilanz (false) oder Handelsbilanz (true) ausgegeben werden sollen. Bei einer Einheitsbilanz spielt der Parameter keine Rolle."
           },
           "response": []
         },
@@ -11493,6 +11517,47 @@
                 "BatchPostings"
               ]
             }
+          },
+          "response": []
+        },
+        {
+          "name": "Read batch posting",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/BatchPostings/:batchPostingId",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "BatchPostings",
+                ":batchPostingId"
+              ],
+              "variable": [
+                {
+                  "key": "batchPostingId",
+                  "value": "2"
+                }
+              ]
+            },
+            "description": "Gibt den angegebenen Buchungsstapel aus."
           },
           "response": []
         },
@@ -11855,6 +11920,159 @@
           "response": []
         },
         {
+          "name": "Read cost centre",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/CostCentres/:costCentre",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "CostCentres",
+                ":costCentre"
+              ],
+              "variable": [
+                {
+                  "key": "costCentre",
+                  "value": "KST_002"
+                }
+              ]
+            },
+            "description": "Gibt die angegebene Kostenstelle aus."
+          },
+          "response": []
+        },
+        {
+          "name": "Read all cost postings",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/CostPostings?top=10",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "CostPostings"
+              ],
+              "query": [
+                {
+                  "key": "count",
+                  "value": "true",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "top",
+                  "value": "10",
+                  "type": "text"
+                },
+                {
+                  "key": "skip",
+                  "value": "10",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "orderby",
+                  "value": "Date desc",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "filter",
+                  "value": "CostCentre eq 'KST_002'",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "select",
+                  "value": "Id,Date,Document,CostType,CostCentre,CostUnit,Amount",
+                  "type": "text",
+                  "disabled": true
+                }
+              ]
+            },
+            "description": "Gibt alle Kostenbuchungen aus.\n\nDie Filterung erfolgt via OData über die Parameter `filter`, `orderby`, `select`, `top`, `skip` und `count`."
+          },
+          "response": []
+        },
+        {
+          "name": "Read cost posting",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/CostPostings/:id",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "CostPostings",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "1"
+                }
+              ]
+            },
+            "description": "Gibt eine einzelne Kostenbuchung anhand ihrer Nummer (`Id`) aus."
+          },
+          "response": []
+        },
+        {
           "name": "Read all cost types",
           "request": {
             "auth": {
@@ -11884,6 +12102,47 @@
                 "CostTypes"
               ]
             }
+          },
+          "response": []
+        },
+        {
+          "name": "Read cost type",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/CostTypes/:costType",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "CostTypes",
+                ":costType"
+              ],
+              "variable": [
+                {
+                  "key": "costType",
+                  "value": "8400"
+                }
+              ]
+            },
+            "description": "Gibt die angegebene Kostenart aus."
           },
           "response": []
         },
@@ -11921,6 +12180,47 @@
           "response": []
         },
         {
+          "name": "Read cost unit",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/CostUnits/:costUnit",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "CostUnits",
+                ":costUnit"
+              ],
+              "variable": [
+                {
+                  "key": "costUnit",
+                  "value": "003-01"
+                }
+              ]
+            },
+            "description": "Gibt den angegebenen Kostenträger aus."
+          },
+          "response": []
+        },
+        {
           "name": "Read all number ranges",
           "request": {
             "auth": {
@@ -11950,6 +12250,47 @@
                 "NumberRanges"
               ]
             }
+          },
+          "response": []
+        },
+        {
+          "name": "Read number range",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/NumberRanges/:numberRange",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "NumberRanges",
+                ":numberRange"
+              ],
+              "variable": [
+                {
+                  "key": "numberRange",
+                  "value": "RE"
+                }
+              ]
+            },
+            "description": "Gibt den angegebenen Nummernkreis aus."
           },
           "response": []
         },
@@ -11987,6 +12328,388 @@
           "response": []
         },
         {
+          "name": "Read open item",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/OpenItems/:openItemNumber",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "OpenItems",
+                ":openItemNumber"
+              ],
+              "variable": [
+                {
+                  "key": "openItemNumber",
+                  "value": "1"
+                }
+              ]
+            },
+            "description": "Gibt den angegebenen offenen Posten aus."
+          },
+          "response": []
+        },
+        {
+          "name": "Read all postings",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/Postings?top=10",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "Postings"
+              ],
+              "query": [
+                {
+                  "key": "withDetails",
+                  "value": "false",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "count",
+                  "value": "true",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "top",
+                  "value": "10",
+                  "type": "text"
+                },
+                {
+                  "key": "skip",
+                  "value": "10",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "orderby",
+                  "value": "Record desc",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "filter",
+                  "value": "Period/Year eq 2023",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "select",
+                  "value": "Record,PostDate,PostingDocument,Canceled",
+                  "type": "text",
+                  "disabled": true
+                }
+              ]
+            },
+            "description": "Gibt alle Buchungen aus. Mit `withDetails=false` werden die Details der Positionen (Steuer, Skonto, Leistungsdatum, ...) nicht mit ausgegeben.\n\nDie Filterung erfolgt via OData über die Parameter `filter`, `orderby`, `select`, `top`, `skip` und `count`.\n\nEs muss ein Wirtschaftsjahr ausgewählt sein, sonst antwortet die Route mit 424."
+          },
+          "response": []
+        },
+        {
+          "name": "Read all postings with filter",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/Postings?withDetails=false&filter=Canceled eq false and Period/Month eq 12",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "Postings"
+              ],
+              "query": [
+                {
+                  "key": "withDetails",
+                  "value": "false",
+                  "type": "text"
+                },
+                {
+                  "key": "filter",
+                  "value": "Canceled eq false and Period/Month eq 12",
+                  "type": "text"
+                }
+              ]
+            },
+            "description": "Gibt alle nicht stornierten Buchungen des Monats Dezember ohne Positionsdetails aus.\n\nDie Filterung erfolgt via OData über die Parameter `filter`, `orderby`, `select`, `top`, `skip` und `count`.\n\nEs muss ein Wirtschaftsjahr ausgewählt sein, sonst antwortet die Route mit 424."
+          },
+          "response": []
+        },
+        {
+          "name": "Read posting",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/Postings/:record",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "Postings",
+                ":record"
+              ],
+              "query": [
+                {
+                  "key": "withDetails",
+                  "value": "false",
+                  "type": "text",
+                  "disabled": true
+                }
+              ],
+              "variable": [
+                {
+                  "key": "record",
+                  "value": "1"
+                }
+              ]
+            },
+            "description": "Gibt eine einzelne Buchung anhand der Satznummer aus.\n\nEs muss ein Wirtschaftsjahr ausgewählt sein, sonst antwortet die Route mit 424."
+          },
+          "response": []
+        },
+        {
+          "name": "Create posting (single document)",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"PostDate\": \"2023-12-31\",\r\n    \"Period\": {\r\n        \"Year\": 2023,\r\n        \"Month\": 12,\r\n        \"Type\": \"Month\"\r\n    },\r\n    \"PostingDocument\": \"2031\",\r\n    \"BalanceType\": \"BalanceOfTrade\",\r\n    \"ServiceDate\": null,\r\n    \"Reversal\": false,\r\n    \"Positions\": [\r\n        {\r\n            \"Account\": \"10000\",\r\n            \"OffsetAccount\": \"8400\",\r\n            \"Text\": \"Rechnung 2031\",\r\n            \"Text2\": \"\",\r\n            \"Amount\": 1190.0,\r\n            \"TaxCode\": \"3\",\r\n            \"Tax\": 19.0,\r\n            \"TaxValue\": 190.0,\r\n            \"Currency\": \"EUR\",\r\n            \"OpenItem\": {\r\n                \"ValueDate\": \"2023-12-31\",\r\n                \"DueDate\": \"2024-01-30\"\r\n            },\r\n            \"Costs\": [\r\n                {\r\n                    \"CostMapping\": \"OffsetAccount\",\r\n                    \"Amount\": -1000.0,\r\n                    \"CostUsingType\": \"Fixed\",\r\n                    \"CostType\": \"8400\",\r\n                    \"CostCentre\": \"KST_002\",\r\n                    \"CostUnit\": \"\"\r\n                }\r\n            ]\r\n        }\r\n    ]\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/Accounting/Postings",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "Postings"
+              ]
+            },
+            "description": "Legt eine Buchung als Einfachbeleg (Konto an Gegenkonto) an. Die Antwort enthält die Satznummer (`Record`) der neuen Buchung.\n\n- Statt `PostingDocument` kann ein Nummernkreis (`NumberRange`) angegeben werden, aber nicht beides.\n- Bei Personenkonten muss `OpenItem` angegeben werden, sonst darf es nicht angegeben werden.\n- `Costs` nur bei aktivierter Kostenrechnung angeben.\n\nEs muss ein Wirtschaftsjahr ausgewählt sein, sonst antwortet die Route mit 424."
+          },
+          "response": []
+        },
+        {
+          "name": "Create posting (collective document)",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"PostDate\": \"2023-12-31\",\r\n    \"Period\": {\r\n        \"Year\": 2023,\r\n        \"Month\": 12,\r\n        \"Type\": \"Month\"\r\n    },\r\n    \"PostingDocument\": \"2032\",\r\n    \"BalanceType\": \"BalanceOfTrade\",\r\n    \"Positions\": [\r\n        {\r\n            \"Account\": \"10000\",\r\n            \"Text\": \"Rechnung 2032\",\r\n            \"Amount\": 1190.0,\r\n            \"Currency\": \"EUR\",\r\n            \"OpenItem\": {\r\n                \"ValueDate\": \"2023-12-31\"\r\n            }\r\n        },\r\n        {\r\n            \"Account\": \"8400\",\r\n            \"Text\": \"Rechnung 2032\",\r\n            \"Amount\": -1190.0,\r\n            \"TaxCode\": \"3\",\r\n            \"Tax\": 19.0,\r\n            \"TaxValue\": -190.0,\r\n            \"Currency\": \"EUR\"\r\n        }\r\n    ]\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/Accounting/Postings",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "Postings"
+              ]
+            },
+            "description": "Legt eine Buchung als Sammelbeleg an. Im Sammelbeleg wird kein Gegenkonto (`OffsetAccount`) angegeben, die Summe der Beträge (`Amount`) aller Positionen muss 0 ergeben.\n\nEs muss ein Wirtschaftsjahr ausgewählt sein, sonst antwortet die Route mit 424."
+          },
+          "response": []
+        },
+        {
+          "name": "Cancel posting",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/Postings/:record/CancelPosting",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "Postings",
+                ":record",
+                "CancelPosting"
+              ],
+              "variable": [
+                {
+                  "key": "record",
+                  "value": "1"
+                }
+              ]
+            },
+            "description": "Storniert eine Buchung anhand der Satznummer. Die Antwort enthält die Satznummer (`Record`) der Stornobuchung.\n\nEs muss ein Wirtschaftsjahr ausgewählt sein, sonst antwortet die Route mit 424."
+          },
+          "response": []
+        },
+        {
+          "name": "Delete posting",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/Postings/:record",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "Postings",
+                ":record"
+              ],
+              "variable": [
+                {
+                  "key": "record",
+                  "value": "1"
+                }
+              ]
+            },
+            "description": "Löscht eine Buchung anhand der Satznummer. Das Löschen ist nur bei Schweizer Mandanten zulässig, sowie beim Treuhänder für dort neu angelegte Buchungen. Sonst muss die Buchung storniert werden.\n\nEs muss ein Wirtschaftsjahr ausgewählt sein, sonst antwortet die Route mit 424."
+          },
+          "response": []
+        },
+        {
           "name": "Read all tax codes",
           "request": {
             "auth": {
@@ -12016,6 +12739,47 @@
                 "TaxCodes"
               ]
             }
+          },
+          "response": []
+        },
+        {
+          "name": "Read tax code",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/TaxCodes/:taxcode",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "TaxCodes",
+                ":taxcode"
+              ],
+              "variable": [
+                {
+                  "key": "taxcode",
+                  "value": "3"
+                }
+              ]
+            },
+            "description": "Gibt den angegebenen Steuerschlüssel aus."
           },
           "response": []
         },
@@ -12062,6 +12826,53 @@
           "response": []
         },
         {
+          "name": "Read validity of a tax code",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/TaxCodes/:taxcode/Validities/:date",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "TaxCodes",
+                ":taxcode",
+                "Validities",
+                ":date"
+              ],
+              "variable": [
+                {
+                  "key": "taxcode",
+                  "value": "3"
+                },
+                {
+                  "key": "date",
+                  "value": "2023-12-31"
+                }
+              ]
+            },
+            "description": "Gibt die Gültigkeit des Steuerschlüssels zum angegebenen Datum aus."
+          },
+          "response": []
+        },
+        {
           "name": "Read all tenant information",
           "request": {
             "auth": {
@@ -12082,15 +12893,56 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{url}}/Accounting/TaxCodes",
+              "raw": "{{url}}/Accounting/Tenants",
               "host": [
                 "{{url}}"
               ],
               "path": [
                 "Accounting",
-                "TaxCodes"
+                "Tenants"
               ]
             }
+          },
+          "response": []
+        },
+        {
+          "name": "Read tenant information",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{AccessToken}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "Authorization",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/Accounting/Tenants/:databaseName",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "Accounting",
+                "Tenants",
+                ":databaseName"
+              ],
+              "variable": [
+                {
+                  "key": "databaseName",
+                  "value": "SL_MWAWI"
+                }
+              ]
+            },
+            "description": "Fragt allgemeine Informationen über diesen Mandanten und seine Jahre ab. databaseName = SL_M[Mandantenname] - Bsp.: SL_MWAWI"
           },
           "response": []
         }
